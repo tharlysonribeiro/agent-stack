@@ -2,8 +2,23 @@
   "name": "agent-stack",
   "description": "Reusable skills and session guidance for Claude Code.",
   "version": "0.1.0",
-  "author": { "name": "Tharlyson Ribeiro" },
+  "author": {
+    "name": "Tharlyson Ribeiro"
+  },
   "license": "MIT",
-  "keywords": ["skills", "hooks", "agents", "workflow"],
-  "skills": ["./skills/karpathy-guidelines", "./skills/coding-principles"]
+  "keywords": [
+    "skills",
+    "hooks",
+    "agents",
+    "workflow"
+  ],
+  "skills": [
+    "./skills/karpathy-guidelines",
+    "./skills/coding-guidelines",
+    "./skills/code-quality",
+    "./skills/decode",
+    "./skills/blast-radius",
+    "./skills/safeguard",
+    "./skills/unslop"
+  ]
 }

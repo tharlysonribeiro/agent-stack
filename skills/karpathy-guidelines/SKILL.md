@@ -1,7 +1,8 @@
 ---
 name: karpathy-guidelines
-description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+description: Apply the original Karpathy Guidelines when the user explicitly requests them.
 license: MIT
+disable-model-invocation: true
 ---
 
 # Karpathy Guidelines
