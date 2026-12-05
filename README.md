@@ -12,7 +12,7 @@ The SessionStart hook supplies concise coding defaults. For deeper guidance, cho
 
 ### Make focused changes
 
-Use [coding-guidelines](skills/coding-guidelines/SKILL.md) to choose a simple design, keep changes scoped, and verify the behavior. Use [karpathy-guidelines](skills/karpathy-guidelines/SKILL.md) when you want to apply the original Karpathy Guidelines.
+Use [coding-guidelines](skills/coding-guidelines/SKILL.md) to choose a simple design, keep changes scoped, and verify behavior. Its Easier To Change (ETC) principle favors designs where likely changes stay local without adding flexibility for imagined futures. Use [karpathy-guidelines](skills/karpathy-guidelines/SKILL.md) when you want to apply the original Karpathy Guidelines.
 
 ```text
 $coding-guidelines implement the order filter and verify it
@@ -56,7 +56,7 @@ $unslop make this PR description clear and natural
 
 All skills are explicitly invoked.
 
-- **[coding-guidelines](skills/coding-guidelines/SKILL.md)**: Practical guidance for design, focused changes, tests, and verification.
+- **[coding-guidelines](skills/coding-guidelines/SKILL.md)**: Practical guidance for design, focused changes, tests, verification, and ETC (Easier To Change).
 - **[code-quality](skills/code-quality/SKILL.md)**: Deep review of structural complexity and maintainability.
 - **[karpathy-guidelines](skills/karpathy-guidelines/SKILL.md)**: The original behavioral guidelines for reducing coding mistakes.
 - **[decode](skills/decode/SKILL.md)**: Explain how code works and investigate the reasons behind its design.

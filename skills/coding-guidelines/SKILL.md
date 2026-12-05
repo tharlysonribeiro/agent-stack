@@ -19,6 +19,11 @@ disable-model-invocation: true
 - Keep responsibilities cohesive and interfaces narrow (SOLID). Preserve callers' contracts, extend through existing seams where they fit, and use abstractions at boundaries with volatile dependencies.
 - Follow local conventions. Preserve unrelated changes and remove only code made unused by this change.
 
+## Easier To Change (ETC)
+
+- Prefer designs that keep likely changes local, understandable, and low-risk. Avoid coupling that makes a small change require broad edits.
+- Optimize for plausible change, not imagined future flexibility; keep today's solution simple.
+
 ## Verify behavior
 
 - For a bug, reproduce the failure when feasible, identify the cause, and verify the fix through the original path. If successive fixes fail the same check, test their shared assumption before trying another fix.
